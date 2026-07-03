@@ -1,0 +1,3 @@
+:HL["/rcast-open-2026/_next/static/chunks/0.8tdzgvun-bz.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=BIZ+UDPGothic&display=swap","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"slug","param":{"type":"d","key":"a99a9367-0a07-4b7a-a2e9-01b4fa327c04","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"hmQ6jg9TOgqIKwxiGEhAN"}
